@@ -1,0 +1,45 @@
+[project]
+name = "adventureworks-ml-analytics"
+version = "1.0.0"
+description = "AdventureWorks ML Analytics Platform with Streamlit Dashboard"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    # Core data science packages - NumPy 1.x for compatibility
+    "numpy>=1.24.0,<2.0.0",
+    "scipy>=1.10.0,<1.14.0", 
+    "pandas>=2.0.0,<2.3.0",
+    "scikit-learn>=1.3.0,<1.6.0",
+    
+    # Database connectivity
+    "sqlalchemy>=2.0.0",
+    "pymysql>=1.0.0",
+    "mysql-connector-python>=8.0.0",
+    
+    # Visualization
+    "matplotlib>=3.7.0",
+    "seaborn>=0.12.0",
+    "plotly>=5.15.0",
+    
+    # Web application
+    "streamlit>=1.25.0",
+    
+    # Utility packages
+    "tqdm>=4.65.0"
+]
+
+[project.optional-dependencies]
+ml-extra = [
+    "xgboost>=1.7.0",
+    "lightgbm>=4.0.0"
+]
+
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = []
+
+[tool.setuptools.packages.find]
+exclude = ["models*", "clv_model*", "ann_clv_model*", "*.egg-info*"]
