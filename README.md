@@ -1,4 +1,4 @@
-# 🚀 AdventureWorks ML Analytics Platform - End-to-End Capstone Project
+#  AdventureWorks ML Analytics Platform - End-to-End Capstone Project
 
 [![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.25+-red.svg)](https://streamlit.io/)
